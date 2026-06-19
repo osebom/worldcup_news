@@ -1,0 +1,174 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f1e8;
+  --bg-accent: #e1d0b3;
+  --surface: rgba(255, 251, 245, 0.76);
+  --surface-strong: rgba(255, 251, 245, 0.92);
+  --border: rgba(59, 41, 24, 0.12);
+  --text: #2f2319;
+  --muted: #725c48;
+  --accent: #0f5c4d;
+  --accent-soft: #d8ebe5;
+  --shadow: 0 24px 70px rgba(54, 33, 12, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.5), transparent 30%),
+    linear-gradient(180deg, var(--bg-accent) 0%, var(--bg) 45%, #fefcf8 100%);
+}
+
+.page-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 56px 20px 80px;
+}
+
+.hero {
+  text-align: center;
+  padding: 32px 0 40px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-family: "Trebuchet MS", sans-serif;
+  color: var(--accent);
+  font-size: 0.78rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(3.2rem, 10vw, 6.5rem);
+  line-height: 0.95;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.scores-panel {
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: 24px;
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.panel-header h2 {
+  margin: 0 0 6px;
+  font-size: 1.4rem;
+}
+
+.panel-header p,
+.updated-at,
+.match-meta,
+.empty-note {
+  margin: 0;
+  color: var(--muted);
+}
+
+.updated-at {
+  white-space: nowrap;
+  font-size: 0.95rem;
+}
+
+.match-list {
+  display: grid;
+  gap: 16px;
+}
+
+.match-card {
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface-strong);
+}
+
+.match-topline,
+.match-meta,
+.team-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.match-topline {
+  margin-bottom: 14px;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+.team-row {
+  align-items: baseline;
+  padding: 8px 0;
+}
+
+.team-name {
+  font-size: 1.2rem;
+}
+
+.team-score {
+  font-size: 2rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.match-meta {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+.empty-state {
+  padding: 24px;
+  border-radius: 20px;
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    padding-top: 36px;
+  }
+
+  .panel-header {
+    flex-direction: column;
+  }
+
+  .updated-at {
+    white-space: normal;
+  }
+
+  .match-meta {
+    flex-direction: column;
+  }
+}
