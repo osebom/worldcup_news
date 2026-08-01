@@ -1,4 +1,5 @@
 import { getWorldCupScores } from "../lib/world-cup";
+import Link from "next/link";
 
 export const revalidate = 300;
 
@@ -19,6 +20,35 @@ export default async function HomePage() {
         <h1>World Cup</h1>
         <p className="subtitle">Scores so far</p>
       </section>
+
+      <div style={{ 
+        textAlign: 'center', 
+        marginBottom: '30px',
+        padding: '20px',
+        background: 'var(--accent-soft)',
+        borderRadius: '20px'
+      }}>
+        <p style={{ margin: '0 0 12px', fontSize: '1.1rem' }}>
+          Want to create a magazine cover from these events?
+        </p>
+        <Link 
+          href="/magazine"
+          style={{
+            display: 'inline-block',
+            padding: '12px 24px',
+            background: 'var(--accent)',
+            color: 'white',
+            textDecoration: 'none',
+            borderRadius: '12px',
+            fontWeight: '600',
+            textTransform: 'uppercase',
+            letterSpacing: '0.08em',
+            fontSize: '0.95rem'
+          }}
+        >
+          Generate Magazine Cover
+        </Link>
+      </div>
 
       <section className="scores-panel">
         <div className="panel-header">

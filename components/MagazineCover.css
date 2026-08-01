@@ -1,0 +1,171 @@
+.magazine-cover {
+  width: 800px;
+  height: 1050px;
+  margin: 0 auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.magazine-background {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.magazine-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3) 0%,
+    rgba(0, 0, 0, 0.1) 40%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+  z-index: 1;
+}
+
+.magazine-header {
+  position: relative;
+  z-index: 2;
+  padding: 30px 40px 20px;
+}
+
+.magazine-title {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 110px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin: 0;
+  color: #fff;
+  text-shadow: 
+    4px 4px 0px #e31e24,
+    5px 5px 0px #000,
+    -1px -1px 0px #000,
+    1px -1px 0px #000,
+    -1px 1px 0px #000,
+    1px 1px 0px #000;
+  text-transform: uppercase;
+  line-height: 0.85;
+}
+
+.magazine-issue {
+  margin-top: 10px;
+}
+
+.issue-date {
+  font-family: 'Georgia', serif;
+  font-size: 16px;
+  font-style: italic;
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.magazine-content {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 40px 40px;
+}
+
+.main-story {
+  margin-top: auto;
+  margin-bottom: 30px;
+}
+
+.main-headline-container {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px 25px;
+  border-left: 6px solid #e31e24;
+}
+
+.main-headline-label {
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #e31e24;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.main-headline {
+  font-family: 'Arial Black', 'Impact', sans-serif;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.1;
+  color: #fff;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+.side-stories {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.side-story {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 15px 20px;
+  border-left: 4px solid #e31e24;
+}
+
+.side-headline {
+  font-family: 'Arial', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #000;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.magazine-footer {
+  position: relative;
+  z-index: 2;
+  padding: 20px 40px;
+  background: rgba(0, 0, 0, 0.85);
+  border-top: 3px solid #e31e24;
+}
+
+.topic-label {
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .magazine-cover {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    aspect-ratio: 800 / 1050;
+  }
+  
+  .magazine-title {
+    font-size: 80px;
+  }
+  
+  .main-headline {
+    font-size: 36px;
+  }
+  
+  .side-headline {
+    font-size: 16px;
+  }
+}
