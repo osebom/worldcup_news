@@ -1,6 +1,7 @@
 {
-  "name": "worldcup_news",
-  "version": "0.1.0",
+  "name": "football-magazine-generator",
+  "version": "1.0.0",
+  "description": "AI-powered app that creates early 2000s style magazine covers for football events",
   "private": true,
   "scripts": {
     "dev": "next dev",
