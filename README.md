@@ -1,16 +1,21 @@
-# Football Magazine Generator
+# Football Magazine Generator ⚽📰
 
 An AI-powered Next.js app that creates early 2000s style magazine covers for football events. Input a query like "day 5 of the 2026 World Cup" and get a styled magazine cover with the biggest headlines from that time period.
 
-## Features
+## ✨ Features
 
-- 🎨 Early 2000s magazine styling (inspired by Rolling Stone, FourFourTwo)
-- 🤖 AI agent analyzes news to find and rank the top 5 headlines
-- 🖼️ Automatic image sourcing for the main cover story
-- ⚽ Supports World Cup, Champions League, Premier League, and more
-- 📰 Real-time news fetching from ESPN and other sources
+- 🎨 **Early 2000s magazine styling** - Inspired by Rolling Stone, FourFourTwo
+- 🤖 **AI agent** - Analyzes news to find and rank the top 5 headlines
+- 🖼️ **Automatic image sourcing** - Finds relevant cover photos
+- ⚽ **Multiple competitions** - World Cup, Champions League, Premier League, and more
+- 📰 **Real-time news** - Fetches from ESPN and other sources
+- 🆓 **Free to use** - All APIs have free tiers
 
-## Setup
+## 🚀 Quick Start
+
+**Want to get started immediately? See [QUICKSTART.md](QUICKSTART.md)** (5 minute setup)
+
+## 📋 Setup
 
 1. **Install Node.js 20 or newer**
 
@@ -85,3 +90,41 @@ If you're running this as a Cursor Cloud Agent, add your secrets at [cursor.com/
 3. (Optional) Add `UNSPLASH_ACCESS_KEY`
 
 The homepage fetches live scoreboard data from ESPN's FIFA World Cup endpoint and refreshes every 5 minutes.
+
+---
+
+## 📚 Documentation
+
+- **[QUICKSTART.md](QUICKSTART.md)** - Get started in 5 minutes
+- **[SETUP.md](SETUP.md)** - Detailed API key setup instructions
+- **[TESTING.md](TESTING.md)** - Manual testing guide and checklist
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** - System design and technical details
+
+## 🤝 Contributing
+
+Contributions are welcome! This project is perfect for:
+- Adding new competitions (La Liga, Serie A, etc.)
+- Improving headline generation prompts
+- Adding new magazine styles
+- Enhancing the UI
+
+## 📝 License
+
+MIT - Feel free to use this for your own projects!
+
+## 🙏 Credits
+
+- AI models via [OpenRouter](https://openrouter.ai/)
+- Images from [Unsplash](https://unsplash.com/) and [Pexels](https://pexels.com/)
+- News data from [ESPN](https://espn.com/)
+- Built with [Next.js](https://nextjs.org/)
+
+## ⚡ Examples
+
+Try these queries:
+- `day 5 of the 2026 World Cup`
+- `matchday 2 of the World Cup`
+- `Champions League matchday 4`
+- `Premier League gameweek 10`
+
+Each generates a unique magazine cover with AI-curated headlines! 🎉
